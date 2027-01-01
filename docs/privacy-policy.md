@@ -18,9 +18,13 @@ KBPop uses Firebase Analytics for product usage, such as app opens, language, co
 
 You can turn analytics off from the Privacy Policy screen in the app. When disabled, KBPop stops sending Firebase Analytics events.
 
-## Purchases and subscriptions
+## Remote configuration
 
-If you buy or restore Pro, Apple App Store or Google Play processes payment, order, and subscription information. KBPop receives the product identifier and purchase status to unlock features. KBPop does not receive your card or payment account details.
+Firebase Remote Config uses an installation identifier to fetch limits and feature settings independently of analytics.
+
+## Purchases and verification
+
+Apple or Google processes payments. KBPop checks store entitlements for purchases, restores and periodic updates. On Android, KBPop queries Google Play for current purchases and verifies the signature, product ID and purchase token on your device. Purchase tokens are not sent to a KBPop server. KBPop caches verified access locally and does not receive card details or photos for verification.
 
 ## Local settings and deletion
 
@@ -36,7 +40,7 @@ KBPop uses Firebase Analytics and the system services provided by Apple App Stor
 
 ## Contact
 
-For privacy questions, please open an issue in this project's [GitHub repository](https://github.com/zmgzmgzmg/image-compression).
+For privacy questions, email 1655462750@qq.com.
 
 ---
 
@@ -60,9 +64,13 @@ KBPop 使用 Firebase Analytics 记录产品使用情况，例如应用打开、
 
 你可以在应用的隐私政策页面关闭分析数据。关闭后，KBPop 会停止发送 Firebase Analytics 事件。
 
-## 购买和订阅
+## 远程配置
 
-如果你购买或恢复 Pro，Apple App Store 或 Google Play 会处理付款、订单和订阅。KBPop 只接收商品标识和购买状态，用于解锁功能，不会接触你的银行卡或付款账户信息。
+Firebase Remote Config 使用安装标识获取额度和功能开关，独立于分析设置。
+
+## 购买和验证
+
+付款由 Apple 或 Google 处理。购买、恢复及定期更新时，应用核对商店权益。Android 通过 Google Play 查询当前持有的商品，并在设备上核验订单签名、商品标识和购买令牌。应用不会将购买令牌发送给 KBPop 服务器。应用在本机缓存已验证的权益，验证不涉及银行卡信息或照片。
 
 ## 本地设置和删除
 
@@ -74,4 +82,4 @@ KBPop 使用 Firebase Analytics、Apple App Store 或 Google Play 提供的系�
 
 ## 联系
 
-如需提出隐私问题，请在项目的 [GitHub 仓库](https://github.com/zmgzmgzmg/image-compression)提交 issue。
+如需提出隐私问题，请联系 1655462750@qq.com。
